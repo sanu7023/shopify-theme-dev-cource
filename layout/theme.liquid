@@ -8,13 +8,13 @@
 </head>
 <body>
     <header>
-        <p>Our store name is dev store.</p>
+        {% sections 'header-group' %}
     </header>
     <main>
         {{ content_for_layout }}
     </main>
     <footer>
-        <p>copyright 2016 dev store</p>
+        {% sections 'footer-group' %}
     </footer>
 </body>
 </html>
